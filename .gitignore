@@ -1,0 +1,33 @@
+# 运行时缓存：runtime.py 按本机环境生成，含机器相关的绝对路径，禁止随包分发
+scripts/runtime.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行时产物（用户跑出来的，不是源码）
+out/
+**/video.mp4
+**/*.wav
+**/transcript_*.txt
+**/segments.json
+**/ocr_lines.jsonl
+**/doubt.json
+**/fusion.json
+**/adjudication*.json
+**/融合稿*.txt
+**/全订正稿*.txt
+**/干净稿_排版.md
+**/回填记录.md
+**/修正记录.md
+**/存疑清单.md
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
